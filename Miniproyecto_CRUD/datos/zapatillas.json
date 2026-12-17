@@ -1,0 +1,154 @@
+{
+  "zapatillas": [
+    {
+      "id": 1,
+      "marca": "Nike",
+      "modelo": "Pegasus 41",
+      "talla": 42,
+      "precio": 129.99,
+      "stock": 8,
+      "tipo": "running",
+      "extras": [
+        "con caja"
+      ],
+      "notas": ""
+    },
+    {
+      "id": 2,
+      "marca": "Adidas",
+      "modelo": "Samba OG",
+      "talla": 40,
+      "precio": 119.95,
+      "stock": 12,
+      "tipo": "casual",
+      "extras": [
+        "con caja"
+      ],
+      "notas": "Muy vendida"
+    },
+    {
+      "id": 3,
+      "marca": "Jordan",
+      "modelo": "Air Jordan 1",
+      "talla": 43,
+      "precio": 179.99,
+      "stock": 3,
+      "tipo": "baloncesto",
+      "extras": [
+        "edición limitada",
+        "con caja"
+      ],
+      "notas": ""
+    },
+    {
+      "id": 4,
+      "marca": "Salomon",
+      "modelo": "XA Pro 3D",
+      "talla": 44,
+      "precio": 140,
+      "stock": 5,
+      "tipo": "montaña",
+      "extras": [
+        "impermeables"
+      ],
+      "notas": ""
+    },
+    {
+      "id": 5,
+      "marca": "New Balance",
+      "modelo": "574",
+      "talla": 41,
+      "precio": 99.99,
+      "stock": 10,
+      "tipo": "casual",
+      "extras": [],
+      "notas": ""
+    },
+    {
+      "id": 6,
+      "marca": "Asics",
+      "modelo": "Gel Nimbus 26",
+      "talla": 42,
+      "precio": 189.99,
+      "stock": 4,
+      "tipo": "running",
+      "extras": [
+        "con caja"
+      ],
+      "notas": ""
+    },
+    {
+      "id": 7,
+      "marca": "Puma",
+      "modelo": "MB.03",
+      "talla": 45,
+      "precio": 134.95,
+      "stock": 2,
+      "tipo": "baloncesto",
+      "extras": [
+        "edición limitada"
+      ],
+      "notas": "Últimas unidades"
+    },
+    {
+      "id": 8,
+      "marca": "Merrell",
+      "modelo": "Moab 3",
+      "talla": 43,
+      "precio": 149.9,
+      "stock": 6,
+      "tipo": "montaña",
+      "extras": [
+        "impermeables",
+        "con caja"
+      ],
+      "notas": ""
+    },
+    {
+      "id": 9,
+      "marca": "Converse",
+      "modelo": "Chuck 70",
+      "talla": 39,
+      "precio": 89.99,
+      "stock": 15,
+      "tipo": "casual",
+      "extras": [],
+      "notas": ""
+    },
+    {
+      "id": 10,
+      "marca": "Brooks",
+      "modelo": "Ghost 16",
+      "talla": 41,
+      "precio": 139.99,
+      "stock": 7,
+      "tipo": "running",
+      "extras": [],
+      "notas": ""
+    },
+    {
+      "id": 11,
+      "marca": "Nike",
+      "modelo": "LeBron 22",
+      "talla": 46,
+      "precio": 199.99,
+      "stock": 1,
+      "tipo": "baloncesto",
+      "extras": [
+        "con caja"
+      ],
+      "notas": ""
+    },
+    {
+      "id": 12,
+      "marca": "Hoka",
+      "modelo": "Speedgoat 6",
+      "talla": 42,
+      "precio": 160,
+      "stock": 4,
+      "tipo": "montaña",
+      "extras": [],
+      "notas": ""
+    }
+  ]
+}
